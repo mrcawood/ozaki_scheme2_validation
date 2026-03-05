@@ -2,9 +2,19 @@
 
 ## 1. Prerequisites
 
-<!-- Hardware assumptions, required modules -->
+- GPU node with GH200 (e.g. c608-131 on Vista/TACC)
+- CUDA module loaded (`nvcc` in PATH)
+- Git
 
-## 2. Run-ID convention
+## 2. Build (run on GPU node)
+
+```bash
+./scripts/setup_build_gh200.sh
+```
+
+Clones GEMMul8 into `deps/GEMMul8`, builds library and tests. Log: `artifacts/build/gh200/build_log.txt`.
+
+## 3. Run-ID convention
 
 Run directories are created under `artifacts/runs/` with the format:
 
@@ -19,14 +29,14 @@ Each run folder includes:
 - `stdout_stderr.txt` — combined output
 - `env_snapshot.txt` — environment snapshot (relevant vars)
 
-## 3. One-liner rebuild + run
+## 4. One-liner rebuild + run
 
-<!-- Document once scripts are wired -->
+<!-- Document once run scripts are wired -->
 
-## 4. Expected runtime and output locations
+## 5. Expected runtime and output locations
 
 <!-- To be filled -->
 
-## 5. Troubleshooting
+## 6. Troubleshooting
 
 <!-- Common issues -->
