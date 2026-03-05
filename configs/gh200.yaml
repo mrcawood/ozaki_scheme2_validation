@@ -1,0 +1,9 @@
+# GH200 benchmark configuration (arXiv:2504.08009 Ozaki Scheme II)
+# Placeholder values; update to match paper tables/figures
+
+matrix_sizes: [256, 512, 1024, 2048, 4096, 8192, 16384]
+k_values: [2, 3, 4, 5, 6, 7, 8]
+variants: [dgemm, os2_fast, os2_accu]
+warmup: 3
+iters: 10
+seed: 42
