@@ -1,0 +1,3 @@
+# Ozaki Scheme II implementation version (stub)
+# Record: codebase, commit hash, release tag
+(TODO)
